@@ -78,6 +78,10 @@ Future improvements may include:
 - Struct layout analysis
 - Rust-specific pattern recognition
 
+## Contributors
+
+- **rigged** - Contributor
+
 ## License
 
 MIT License
