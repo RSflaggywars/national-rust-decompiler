@@ -1,0 +1,16 @@
+[package]
+name = "national-rust-decompiler"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust decompiler for analyzing compiled Rust binaries"
+license = "MIT"
+repository = "https://github.com/RSflaggywars/national-rust-decompiler"
+
+[dependencies]
+goblin = "0.8"
+object = "0.36"
+capstone = "0.12"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+colored = "2.1"
