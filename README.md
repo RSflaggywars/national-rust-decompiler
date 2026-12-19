@@ -81,6 +81,7 @@ Future improvements may include:
 ## Contributors
 
 - **rigged** - Contributor
+- **Devin** - AI Assistant
 
 ## License
 
